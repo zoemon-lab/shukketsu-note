@@ -2,7 +2,7 @@
   "name": "シュッケツノート｜出欠・欠課カウント",
   "short_name": "シュッケツ",
   "description": "欠席・遅刻・早退と授業ごとの欠課を、毎日の時間割変更に合わせて自動で数える先生のための出欠アプリ。データは端末の中だけ。",
-  "id": "./",
+  "id": "/shukketsu-note/",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
